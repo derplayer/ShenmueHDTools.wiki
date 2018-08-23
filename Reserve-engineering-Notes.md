@@ -9,28 +9,28 @@ my guess is that the hashes are just for reference for the executeable to know w
 
 Header Specs
 
-Unknown1 (4 Bytes)
-Unknown2 (4 Bytes)
-Unknown3 (4 Bytes)
-Reserved1 (4 Bytes)
-Timestamp (4 Bytes)
-Reserved2 (4 Bytes)
-RenderType (4 Bytes)
-Reserved3 (4 Bytes)
-Unknown4 (4 Bytes, Hash of the header?)
-Reserved4 (4 Bytes)
-TacSize (4 Bytes)
-Reserved5 (4 Bytes)
-Unknown5 (4 Bytes)
-Reserved6 (4 Bytes)
-Unknown6 (4 Bytes)
-Unknown7 (12 Bytes, Or 3 x 4 Bytes?)
+* Unknown1 (4 Bytes)
+* Unknown2 (4 Bytes)
+* Unknown3 (4 Bytes)
+* Reserved1 (4 Bytes)
+* Timestamp (4 Bytes)
+* Reserved2 (4 Bytes)
+* RenderType (4 Bytes)
+* Reserved3 (4 Bytes)
+* Unknown4 (4 Bytes, Hash of the header?)
+* Reserved4 (4 Bytes)
+* TacSize (4 Bytes)
+* Reserved5 (4 Bytes)
+* Unknown5 (4 Bytes)
+* Reserved6 (4 Bytes)
+* Unknown6 (4 Bytes)
+* Unknown7 (12 Bytes, Or 3 x 4 Bytes?)
 
 File Entry
 
-4 Byte  - padding (at file begin)
-4 Byte  - file_begin pointer
-4 Byte  - padding
-4 Byte  - file_size value
-4 Byte  - padding
-12 Byte - file_unknownhash (Or 3 x 4 Bytes?)
+* 4 Byte  - padding (at file begin)
+* 4 Byte  - file_begin pointer
+* 4 Byte  - padding
+* 4 Byte  - file_size value
+* 4 Byte  - padding
+* 12 Byte - file_unknownhash (Or 3 x 4 Bytes?)
