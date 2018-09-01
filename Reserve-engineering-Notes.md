@@ -21,7 +21,11 @@ my guess is that the hashes are just for reference for the executeable to know w
 | 0x28 | 0x08 | - | TAC File Size | true |
 | 0x30 | 0x08 | - | File Count | true |
 
-After the TAD header there are 4 bytes for the file count again
+After the TAD header there are 4 bytes for the file count again:
+
+| Position | Length | Value | Description | Changeable |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 0x38 | 0x04 | - | File Count | true |
 
 ### Checksum
 The Header checksum is calculated with the MurmurHash2 hash function
