@@ -18,6 +18,10 @@ my guess is that the hashes are just for reference for the executeable to know w
 | 0x10 | 0x04 | - | Timestamp (time_t) | true |
 | 0x18 | 0x04 | 0x64783131 ("dx11") | Graphics API that should be used | false? |
 | 0x20 | 0x04 | - | Header Checksum (MurmurHash2) | true |
+| 0x28 | 0x08 | - | TAC File Size | true |
+| 0x30 | 0x08 | - | Unknown | false |
+| 0x38 | 0x04 | - | Unknown | false |
+| 0x3C | 0x0C | - | Unknown | false |
 
 ### Checksum
 The Header checksum is calculated with the MurmurHash2 hash function
@@ -25,28 +29,8 @@ using the following parameters:
 | Parameter | Value |
 | ------------- | ------------- |
 | Initialization Seed | 66EE5D0h |
-| Initialization Seed | 66EE5D0h |
-* initialization seed = 66EE5D0h
-* m = 5BD1E995h
-* r = 18h
-
-
-* Identifier (4 Bytes)
-* Unknown2 (4 Bytes)
-* Unknown3 (4 Bytes)
-* Reserved1 (4 Bytes)
-* Timestamp (4 Bytes)
-* Reserved2 (4 Bytes)
-* RenderType (4 Bytes)
-* Reserved3 (4 Bytes)
-* Unknown4 (4 Bytes, Hash of the header?)
-* Reserved4 (4 Bytes)
-* TacSize (4 Bytes)
-* Reserved5 (4 Bytes)
-* Unknown5 (4 Bytes)
-* Reserved6 (4 Bytes)
-* Unknown6 (4 Bytes)
-* Unknown7 (12 Bytes, Or 3 x 4 Bytes?)
+| m (multiplier) | 5BD1E995h |
+| r (rotation) | 18h|
 
 File Entry
 
