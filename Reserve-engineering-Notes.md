@@ -9,7 +9,7 @@ my guess is that the hashes are just for reference for the executeable to know w
 
 ## TAD File
 
-### Header
+### Header (0x00 - 0x38) [56 Bytes]
 | Position | Length | Value | Description | Changeable |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | 0x01000000 (1) | File Type Identifier | false |
@@ -19,9 +19,9 @@ my guess is that the hashes are just for reference for the executeable to know w
 | 0x18 | 0x04 | 0x64783131 ("dx11") | Graphics API that should be used | false? |
 | 0x20 | 0x04 | - | Header Checksum (MurmurHash2) | true |
 | 0x28 | 0x08 | - | TAC File Size | true |
-| 0x30 | 0x08 | - | Unknown | false |
-| 0x38 | 0x04 | - | Unknown | false |
-| 0x3C | 0x0C | - | Unknown | false |
+| 0x30 | 0x08 | - | File Count | true |
+
+After the TAD header there are 4 bytes for the file count again
 
 ### Checksum
 The Header checksum is calculated with the MurmurHash2 hash function
@@ -33,12 +33,13 @@ using the following parameters:
 | m (multiplier) | 5BD1E995h |
 | r (rotation) | 18h |
 
-Only the first 56 Bytes of the header get hashed.
+Before hashing the header zero the hash inside the header.
 
-### File Entry Header
+### File Entry Header [32 Bytes]
 | Position | Length | Description | Changeable |
 | ------------- | ------------- | ------------- | ------------- |
-| 0x00 | 0x04 | Unknown | false |
-| 0x04 | 0x08 | File start offset inside TAC | true |
-| 0x0C | 0x08 | File size | true |
-| 0x14 | 0x0C | Unknown hash | true? |
+| 0x00 | 0x08 | Unknown (Hash?) | ? |
+| 0x08 | 0x08 | Unknown (Hash?) | ? |
+| 0x10 | 0x08 | File start offset inside TAC | true |
+| 0x18 | 0x08 | File size | true |
+
