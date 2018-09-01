@@ -26,17 +26,19 @@ my guess is that the hashes are just for reference for the executeable to know w
 ### Checksum
 The Header checksum is calculated with the MurmurHash2 hash function
 using the following parameters:
+
 | Parameter | Value |
 | ------------- | ------------- |
 | Initialization Seed | 66EE5D0h |
 | m (multiplier) | 5BD1E995h |
-| r (rotation) | 18h|
+| r (rotation) | 18h |
 
-File Entry
+Only the first 56 Bytes of the header get hashed.
 
-* 4 Byte  - padding (at file begin)
-* 4 Byte  - file_begin pointer
-* 4 Byte  - padding
-* 4 Byte  - file_size value
-* 4 Byte  - padding
-* 12 Byte - file_unknownhash (Or 3 x 4 Bytes?)
+### File Entry Header
+| Position | Length | Description | Changeable |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 0x00 | 0x04 | Unknown | false |
+| 0x04 | 0x08 | File start pointer inside TAC | true |
+| 0x0C | 0x08 | File size | true |
+| 0x14 | 0x0C | Unknown hash | true? |
