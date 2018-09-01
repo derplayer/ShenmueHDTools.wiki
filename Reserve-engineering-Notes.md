@@ -39,6 +39,6 @@ Only the first 56 Bytes of the header get hashed.
 | Position | Length | Description | Changeable |
 | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | Unknown | false |
-| 0x04 | 0x08 | File start pointer inside TAC | true |
+| 0x04 | 0x08 | File start offset inside TAC | true |
 | 0x0C | 0x08 | File size | true |
 | 0x14 | 0x0C | Unknown hash | true? |
