@@ -11,7 +11,7 @@ my guess is that the hashes are just for reference for the executeable to know w
 
 ### Header (0x00 - 0x38) [56 Bytes]
 | Position | Length | Value | Description | Changeable |
-| ------------- | ------------- | ------------- | ------------- | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | 
 | 0x00 | 0x04 | 0x01000000 (1) | File Type Identifier | false |
 | 0x04 | 0x04 | 0x05000000 (5) | Hardcoded Identifier | false |
 | 0x08 | 0x04 | 0x02000000 (2) | Hardcoded Identifier | false |
@@ -24,7 +24,7 @@ my guess is that the hashes are just for reference for the executeable to know w
 After the TAD header there are 4 bytes for the file count again:
 
 | Position | Length | Description | Changeable |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | 0x38 | 0x04 | File Count | true |
 
 ### Checksum
