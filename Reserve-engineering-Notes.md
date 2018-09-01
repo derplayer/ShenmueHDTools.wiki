@@ -36,9 +36,8 @@ using the following parameters:
 Only the first 56 Bytes of the header get hashed.
 
 ### File Entry Header
-
 | Position | Length | Description | Changeable |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | Unknown | false |
 | 0x04 | 0x08 | File start pointer inside TAC | true |
 | 0x0C | 0x08 | File size | true |
