@@ -36,6 +36,7 @@ using the following parameters:
 Only the first 56 Bytes of the header get hashed.
 
 ### File Entry Header
+
 | Position | Length | Description | Changeable |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | Unknown | false |
