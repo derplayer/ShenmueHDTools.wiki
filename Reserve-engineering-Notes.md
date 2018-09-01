@@ -6,12 +6,12 @@ https://github.com/castano/nvidia-texture-tools
 But the game will also work with normal DXT1 DDS files
 The game ignores hash checks? Passthrough of  all hash references and unknown values is pretty fine, the game seems to eat those without problems
 my guess is that the hashes are just for reference for the executeable to know what file is needed or the validation warnings are just simply ignored by code
-
+https://github.com/derplayer/ShenmueHDTools/wiki/_new
 ## TAD File
 
 ### Header (0x00 - 0x38) [56 Bytes]
 | Position | Length | Value | Description | Changeable |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- | 
 | 0x00 | 0x04 | 0x01000000 (1) | File Type Identifier | false |
 | 0x04 | 0x04 | 0x05000000 (5) | Hardcoded Identifier | false |
 | 0x08 | 0x04 | 0x02000000 (2) | Hardcoded Identifier | false |
