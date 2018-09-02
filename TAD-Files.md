@@ -19,7 +19,7 @@ After the TAD header there are 4 bytes for the file count again:
 | 0x38 | 0x04 | File Count | true |
 
 ### Checksum
-The Header checksum is calculated with the MurmurHash2 hash function
+The Header checksum is calculated with an special MurmurHash2 hash function
 using the following parameters:
 
 | Parameter | Value |
