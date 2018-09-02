@@ -50,4 +50,5 @@ The more complex the string the more DWords (4 Bytes) are used inside the file e
 ### ASM Notes
 #### GetPointerFromFilename(char* filename, struct{int v1, int v2}** s)
 **Address:** BaseOffset + 2A2640
+
 This function returns the pointer of the given file inside the tac file.
