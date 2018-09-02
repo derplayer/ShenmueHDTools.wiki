@@ -1,5 +1,5 @@
 Welcome to the ShenmueHDTools wiki!
 
 Reverse Engineering Pages:
-* [Notes](https://github.com/derplayer/ShenmueHDTools/wiki/Reserve-engineering-Notes)
+* [DDS Files](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
 * [TAD Files](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files) - TAD file documentation
