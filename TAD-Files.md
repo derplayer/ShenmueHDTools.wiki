@@ -105,6 +105,9 @@ ReadFile(.//Archives/dx11//data//common_5b69b0ee.tac, 175A73492C0)
 etc...
 
 
+#### TADEntryReader()
+**Address:** BaseOffset + 28FB40
+
 #### ReadFunction(?)
 **Address:** BaseOffset + 28F3E0
 
