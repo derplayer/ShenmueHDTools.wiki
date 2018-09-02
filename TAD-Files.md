@@ -52,3 +52,4 @@ The more complex the string the more DWords (4 Bytes) are used inside the file e
 **Address:** BaseOffset + 2A2640
 
 This function returns the pointer of the given file inside the tac file.
+The struct argument is mostly an nullptr and has no big impact, but when it is not it points to other modules which is weird.
