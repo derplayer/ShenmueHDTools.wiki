@@ -47,7 +47,7 @@ The AssetRemapping.json gets loaded at the start of the game which is found in t
 
 The more complex the string the more DWords (4 Bytes) are used inside the file entry
 
-### ASM Notes
+### ASM Notes (Build Version: 108434)
 #### GetPointerFromFilename(char* filename, struct{int v1, int v2}** s)
 **Address:** BaseOffset + 2A2640
 
