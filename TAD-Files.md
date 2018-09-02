@@ -44,3 +44,5 @@ The file entries contain 16 Bytes of some sort of hash values which correspond t
 Hash Table Lookup seems not plausible because not all filename string parts are inside the executable.
 
 The AssetRemapping.json gets loaded at the start of the game which is found in the common_5b6c4cd0.tad/tac as the first entry. This file holds all the strings for the filenames inside an hash collision map which would suggest an hash table lookup.
+
+The more complex the string the more DWords (4 Bytes) are used inside the file entry
