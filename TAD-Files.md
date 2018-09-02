@@ -1,3 +1,4 @@
+The TAD files contain the indices of the files inside the corresponding TAC files.
 
 ### Header (0x00 - 0x38) [56 Bytes]
 | Position | Length | Value | Description | Changeable |
@@ -36,3 +37,10 @@ Before hashing the header zero the hash inside the header.
 | 0x08 | 0x08 | Unknown (Hash?) | ? |
 | 0x10 | 0x08 | File start offset inside TAC | true |
 | 0x18 | 0x08 | File size | true |
+
+### File Entry String Hashes
+The file entries contain 16 Bytes of some sort of hash values which correspond to the filenames in some way.
+
+Hash Table Lookup seems not plausible because not all filename string parts are inside the executable.
+
+The AssetRemapping.json gets loaded at the start of the game which is found in the common_5b6c4cd0.tad/tac as the first entry. This file holds all the strings for the filenames inside an hash collision map which would suggest an hash table lookup.
