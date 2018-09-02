@@ -48,6 +48,63 @@ The AssetRemapping.json gets loaded at the start of the game which is found in t
 The more complex the string the more DWords (4 Bytes) are used inside the file entry
 
 ### ASM Notes (Build Version: 108434)
+
+#### File Initialization
+**First Loading**
+
+ReadFile(.//Archives/dx11//data//audio_eng_5b69b0ee.tad, 1759B329EE0)
+
+ReadFile(.//Archives/dx11//data//audio_jap_5b69b0ee.tad, 1759B329EE0)
+
+ReadFile(.//Archives/dx11//data//common_5b69b0ee.tad, 1759B332140)
+
+ReadFile(.//Archives/dx11//data//common_5b6c4cd0.tad, 1759CCE3C50)
+
+ReadFile(.//Archives/dx11//data//disk_5b69b0ee.tad, 1759CCE3C50)
+
+ReadFile(.//Archives/dx11//data//shaders_pc_5b69b0ee.tad, 1759B329EE0)
+
+ReadFile(.//Archives/dx11//data//shaders_xb1_5b69b0ee.tad, 1759B329EE0)
+
+**Second Loading**
+
+ReadFile(.//Archives/dx11//data//common_5b6c4cd0.tad, 1759979FB60)
+
+ReadFile(.//Archives/dx11//data//audio_eng_5b69b0ee.tad, 1759B328FD0)
+
+ReadFile(.//Archives/dx11//data//audio_jap_5b69b0ee.tad, 1759B328FD0)
+
+ReadFile(.//Archives/dx11//data//common_5b69b0ee.tad, 1759B332140)
+
+ReadFile(.//Archives/dx11//data//disk_5b69b0ee.tad, 1759CCE3C50)
+
+ReadFile(.//Archives/dx11//data//shaders_pc_5b69b0ee.tad, 1759B328FD0)
+
+ReadFile(.//Archives/dx11//data//shaders_xb1_5b69b0ee.tad, 1759B328FD0)
+
+**AssetRemapping.json**
+
+This makes no sense without loading the TAC file and it should not be able to get a pointer but it does.
+
+GetPointerFromFilename(./tex/assets//Remap/AssetRemapping.json, s0[7FF9C11F0704]{48C88B48, 48C88B4C})
+
+**TAC Loading**
+
+ReadFile(.//Archives/dx11//data//common_5b6c4cd0.tac, 1759CCE3C50)
+
+ReadFile(.//Archives/dx11//data//disk_5b69b0ee.tac, 175A71055C0)
+
+ReadFile(.//Archives/dx11//data//shaders_pc_5b69b0ee.tac, 175A70341D0)
+
+...
+
+ReadFile(.//Archives/dx11//data//common_5b69b0ee.tac, 175A73492C0)
+
+...
+
+etc...
+
+
 #### ReadFunction(?)
 **Address:** BaseOffset + 28F3E0
 
