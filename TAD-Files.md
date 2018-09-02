@@ -84,13 +84,13 @@ ReadFile(.//Archives/dx11//data//shaders_xb1_5b69b0ee.tad, 1759B328FD0)
 
 **AssetRemapping.json**
 
-This makes no sense without loading the TAC file and it should not be able to get a pointer but it does.
-
 GetPointerFromFilename(./tex/assets//Remap/AssetRemapping.json, s0[7FF9C11F0704]{48C88B48, 48C88B4C})
 
-**TAC Loading**
+//Forced by AssetRemapping.json
 
 ReadFile(.//Archives/dx11//data//common_5b6c4cd0.tac, 1759CCE3C50)
+
+**TAC Loading**
 
 ReadFile(.//Archives/dx11//data//disk_5b69b0ee.tac, 175A71055C0)
 
