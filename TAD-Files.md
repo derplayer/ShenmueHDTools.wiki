@@ -63,6 +63,7 @@ The final hash gets calculated from the MurmurHash2 and goes as follows:
 MurmurHash2 * 0x1003F + Filename.Length^2 * 0x2001F
 
 Most files get two time hashing so for Example:
+
 | Step | Value |
 | ------------- | ------------- |
 | Input | "/ui/font/english.fontdef?font=0&image=1" |
