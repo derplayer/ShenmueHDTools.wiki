@@ -34,10 +34,10 @@ For code implementation: [Link](https://github.com/derplayer/ShenmueHDTools/blob
 ### File Entry Header [32 Bytes]
 | Position | Length | Description | Changeable |
 | ------------- | ------------- | ------------- | ------------- |
-| 0x00 | 0x04 | Filename Hash | false |
-| 0x04 | 0x04 | Unknown (Hash?) | ? |
+| 0x00 | 0x04 | Final Filename Hash | false |
+| 0x04 | 0x04 | Pre Filename Hash | false |
 | 0x08 | 0x04 | Unknown (Hash?) | ? |
-| 0x0C | 0x04 | Unknown (Hash?) | ? |
+| 0x0C | 0x04 | Empty | - |
 | 0x10 | 0x08 | File start offset inside TAC | true |
 | 0x18 | 0x08 | File size | true |
 
@@ -48,7 +48,7 @@ Hash Table Lookup seems not plausible because not all filename string parts are 
 
 BUT the AssetRemapping.json gets loaded at the start of the game which is found in the common_5b6c4cd0.tad/tac as the first entry. This file holds all the strings for the filenames inside an hash collision map which would suggest an hash table lookup.
 
-#### Filename Hash
+#### Final Filename Hash
 The first DWord (4 Bytes) contains an MurmurHash2 of the filename which before gets trimmed off, set all characters to there lower self and removing all the '/' forward slashes from the path.
 
 | Step | Value |
@@ -62,7 +62,19 @@ The final hash gets calculated from the MurmurHash2 and goes as follows:
 
 MurmurHash2 * 0x1003F + Filename.Length^2 * 0x2001F
 
-Most files get two time hashing so for Example:
+#### Pre Filename Hash
+The second DWord (4 Bytes) contains the first MurmurHash2 that is needed for the Final Filename Hash. The hash gets appended to the filename before hashing the Final Filename Hash.
+
+| Step | Value |
+| ------------- | ------------- |
+| Input | "/ui/font/english.fontdef?font=0&image=1" |
+| MurmurHash2  | 0x6F742957 |
+| New Filename | "/ui/font/english.fontdef.6f742957.00000000" |
+| String Preperation | "uifontenglish.fontdef.6f742957" |
+
+Hash = 0x6F742957
+
+#### Pre + Final Filename Hash Example
 
 | Step | Value |
 | ------------- | ------------- |
