@@ -77,6 +77,8 @@ Most files get two time hashing so for Example:
 | MurmurHash2 | 0xA1C2969A |
 | Final Hash | 0x741DF296 |
 
+There seems to be an disconnect between "/tex/assets/" prefix files and the others. Only the ones with the prefix can be found in the TAD file. The others could be from the disk that get remapped.
+
 ### ASM Notes (Build Version: 108434)
 
 #### File Initialization
