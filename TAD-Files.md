@@ -44,6 +44,10 @@ For code implementation: [Link](https://github.com/derplayer/ShenmueHDTools/blob
 ### File Entry String Hashes
 The file entries contain 16 Bytes of some sort of hash values which correspond to the filenames in some way.
 
+Hash Table Lookup seems not plausible because not all filename string parts are inside the executable.
+
+BUT the AssetRemapping.json gets loaded at the start of the game which is found in the common_5b6c4cd0.tad/tac as the first entry. This file holds all the strings for the filenames inside an hash collision map which would suggest an hash table lookup.
+
 #### Filename Hash
 The first DWord (4 Bytes) contains an MurmurHash2 of the filename which before gets trimmed off, set all characters to there lower self and removing all the '/' forward slashes from the path.
 
@@ -58,9 +62,17 @@ The final hash gets calculated from the MurmurHash2 and goes as follows:
 
 MurmurHash2 * 0x1003F + Filename.Length^2 * 0x2001F
 
-Hash Table Lookup seems not plausible because not all filename string parts are inside the executable.
-
-BUT the AssetRemapping.json gets loaded at the start of the game which is found in the common_5b6c4cd0.tad/tac as the first entry. This file holds all the strings for the filenames inside an hash collision map which would suggest an hash table lookup.
+Most files get two time hashing so for Example:
+| Step | Value |
+| ------------- | ------------- |
+| Input | "/ui/font/english.fontdef?font=0&image=1" |
+| MurmurHash2  | 0x6F742957 |
+| New Filename | "/ui/font/english.fontdef.6f742957.00000000" |
+| String Preperation | "uifontenglish.fontdef.6f742957" |
+| MurmurHash2 | 0xFE333346 (Don't know source) |
+| Add Prefix | "./tex/assets///ui/font/english.fontdef.6f742957.00000000" |
+| String Preperation | "texassetsuifontenglish.fontdef.6f742957" |
+| Final Hash | 0x741DF296 |
 
 ### ASM Notes (Build Version: 108434)
 
