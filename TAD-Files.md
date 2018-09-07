@@ -34,8 +34,8 @@ For code implementation: [Link](https://github.com/derplayer/ShenmueHDTools/blob
 ### File Entry Header [32 Bytes]
 | Position | Length | Description | Changeable |
 | ------------- | ------------- | ------------- | ------------- |
-| 0x00 | 0x04 | Final Filename Hash | false |
-| 0x04 | 0x04 | Pre Filename Hash | false |
+| 0x00 | 0x04 | Final Filename Hash | false (changeable if the filename is not already in use) |
+| 0x04 | 0x04 | Pre Filename Hash | false (changeable if the filename is not already in use) |
 | 0x08 | 0x04 | Unknown (Hash?) | ? |
 | 0x0C | 0x04 | Empty | - |
 | 0x10 | 0x08 | File start offset inside TAC | true |
