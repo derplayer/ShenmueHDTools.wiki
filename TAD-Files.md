@@ -41,14 +41,35 @@ For code implementation: [Link](https://github.com/derplayer/ShenmueHDTools/blob
 | 0x10 | 0x08 | File start offset inside TAC | true |
 | 0x18 | 0x08 | File size | true |
 
+### File Entry Header [32 Bytes]
+| Position | Length | Description | Changeable |
+| ------------- | ------------- | ------------- | ------------- |
+| 0x00 | 0x04 | Filename Hash | false |
+| 0x04 | 0x04 | Unknown (Hash?) | ? |
+| 0x08 | 0x04 | Unknown (Hash?) | ? |
+| 0x0C | 0x04 | Unknown (Hash?) | ? |
+| 0x10 | 0x08 | File start offset inside TAC | true |
+| 0x18 | 0x08 | File size | true |
+
 ### File Entry String Hashes
 The file entries contain 16 Bytes of some sort of hash values which correspond to the filenames in some way.
 
+#### Filename Hash
+The first DWord (4 Bytes) contains an MurmurHash2 of the filename which before gets trimmed off, set all characters to there lower self and removing all the '/' forward slashes from the path.
+
+| Step | Value |
+| ------------- | ------------- |
+| Input | "./tex/assets//Remap/AssetRemapping.json" |
+| String Preperation | "texassetsremapassetremapping.json" |
+| MurmurHash2 | 0xD931A585 |
+| Final Hash | 0x46C8021E |
+
+The final hash gets calculated from the MurmurHash2 and goes as follows:
+MurmurHash2 * 0x1003F + Filename.Length^2 * 0x2001F
+
 Hash Table Lookup seems not plausible because not all filename string parts are inside the executable.
 
-The AssetRemapping.json gets loaded at the start of the game which is found in the common_5b6c4cd0.tad/tac as the first entry. This file holds all the strings for the filenames inside an hash collision map which would suggest an hash table lookup. The only problem is the file is inside an TAC file so how it gets the hardcoded filename to the hash is a mystery for now.
-
-The more complex the string the more DWords (4 Bytes) are used inside the file entry
+BUT the AssetRemapping.json gets loaded at the start of the game which is found in the common_5b6c4cd0.tad/tac as the first entry. This file holds all the strings for the filenames inside an hash collision map which would suggest an hash table lookup.
 
 ### ASM Notes (Build Version: 108434)
 
