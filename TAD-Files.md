@@ -29,6 +29,7 @@ using the following parameters:
 | r (rotation) | 18h |
 
 Before hashing the header zero the hash inside the header.
+For code implementation: [Link](https://github.com/derplayer/ShenmueHDTools/blob/master/Project/Main/Hash.cs)
 
 ### File Entry Header [32 Bytes]
 | Position | Length | Description | Changeable |
