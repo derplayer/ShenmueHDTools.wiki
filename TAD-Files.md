@@ -73,6 +73,7 @@ Most files get two time hashing so for Example:
 | MurmurHash2 | 0xFE333346 (Don't know use) |
 | Add Prefix | "./tex/assets///ui/font/english.fontdef.6f742957.00000000" |
 | String Preperation | "texassetsuifontenglish.fontdef.6f742957" |
+| MurmurHash2 | 0xA1C2969A |
 | Final Hash | 0x741DF296 |
 
 ### ASM Notes (Build Version: 108434)
