@@ -65,6 +65,7 @@ The first DWord (4 Bytes) contains an MurmurHash2 of the filename which before g
 | Final Hash | 0x46C8021E |
 
 The final hash gets calculated from the MurmurHash2 and goes as follows:
+
 MurmurHash2 * 0x1003F + Filename.Length^2 * 0x2001F
 
 Hash Table Lookup seems not plausible because not all filename string parts are inside the executable.
