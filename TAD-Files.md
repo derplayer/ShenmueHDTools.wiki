@@ -89,8 +89,6 @@ Hash = 0x6F742957
 | MurmurHash2 | 0xA1C2969A |
 | Final Hash | 0x741DF296 |
 
-There seems to be an disconnect between "/tex/assets/" prefix files and the others. Only the ones with the prefix can be found in the TAD file. The others could be from the disk that get remapped.
-
 ### ASM Notes (Build Version: 108434)
 
 #### File Initialization
@@ -149,9 +147,6 @@ ReadFile(.//Archives/dx11//data//shaders_pc_5b69b0ee.tac, 175A70341D0)
 ReadFile(.//Archives/dx11//data//common_5b69b0ee.tac, 175A73492C0)
 
 ...
-
-etc...
-
 
 #### TADEntryReader()
 **Address:** BaseOffset + 28FB40
