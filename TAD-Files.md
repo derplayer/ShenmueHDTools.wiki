@@ -80,6 +80,7 @@ Most files get two time hashing so for Example:
 
 #### File Initialization
 **First Loading**
+
 Here the tad files get validated via the header hash and sorted by their timestamp to know which to load and overwrite another.
 
 ReadFile(.//Archives/dx11//data//audio_eng_5b69b0ee.tad, 1759B329EE0)
@@ -97,6 +98,7 @@ ReadFile(.//Archives/dx11//data//shaders_pc_5b69b0ee.tad, 1759B329EE0)
 ReadFile(.//Archives/dx11//data//shaders_xb1_5b69b0ee.tad, 1759B329EE0)
 
 **Second Loading**
+
 Seems to load the TAD file entries and stores them in RAM.
 
 ReadFile(.//Archives/dx11//data//common_5b6c4cd0.tad, 1759979FB60)
