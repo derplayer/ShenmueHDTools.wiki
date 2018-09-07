@@ -70,7 +70,8 @@ Most files get two time hashing so for Example:
 | MurmurHash2  | 0x6F742957 |
 | New Filename | "/ui/font/english.fontdef.6f742957.00000000" |
 | String Preperation | "uifontenglish.fontdef.6f742957" |
-| MurmurHash2 | 0xFE333346 (Don't know use) |
+| MurmurHash2 | 0xBCF67468 (Don't know use) |
+| Final Hash | 0xFE333346 (Don't know use) |
 | Add Prefix | "./tex/assets///ui/font/english.fontdef.6f742957.00000000" |
 | String Preperation | "texassetsuifontenglish.fontdef.6f742957" |
 | MurmurHash2 | 0xA1C2969A |
