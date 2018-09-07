@@ -34,16 +34,6 @@ For code implementation: [Link](https://github.com/derplayer/ShenmueHDTools/blob
 ### File Entry Header [32 Bytes]
 | Position | Length | Description | Changeable |
 | ------------- | ------------- | ------------- | ------------- |
-| 0x00 | 0x04 | Filename (toLower() + replace('/', '')) MurmurHash2 | false |
-| 0x04 | 0x04 | Unknown (Hash?) | ? |
-| 0x08 | 0x04 | Unknown (Hash?) | ? |
-| 0x0C | 0x04 | Unknown (Hash?) | ? |
-| 0x10 | 0x08 | File start offset inside TAC | true |
-| 0x18 | 0x08 | File size | true |
-
-### File Entry Header [32 Bytes]
-| Position | Length | Description | Changeable |
-| ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | Filename Hash | false |
 | 0x04 | 0x04 | Unknown (Hash?) | ? |
 | 0x08 | 0x04 | Unknown (Hash?) | ? |
