@@ -1,5 +1,9 @@
 There are many hardcoded filenames inside the executable itself.
 
+## How files get loaded
+Hardcoded files get loaded when needed.
+Some files have references to other files that are not hardcoded. In this case when the reference gets read the loader task gets this reference filename and searches for this filename in the TAD files.  
+
 ## Audio Filenames
 The audio filenames are hardcoded and will be extracted from the executable.
 
