@@ -1,4 +1,13 @@
 There are many hardcoded filenames inside the executable itself.
 
+## Audio Filenames
+The audio filenames are hardcoded and will be extracted from the executable.
+
+## Common Filenames
+This one is a bit more tricky because filenames get only searched when they are needed and there are only a limited amount of hardcoded filenames. The plan is to extract all the hardcoded filenames for the common file and open them up to see their references to other files.
+
 ## Disk Filenames
 The disk filenames (and parts of some filenames) are hardcoded inside the executable an get build (appended) to create the full filenames. Because this is tedious work to extract those parts and build them together, we use the real disk images and extract all filenames from these. With these filenames we can then create all the hashes and search for all the existing ones inside the disk TAD file.
+
+## Shader Filenames
+The shader filenames are hardcoded and will be extracted from the executable.
