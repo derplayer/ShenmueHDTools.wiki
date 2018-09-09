@@ -4,11 +4,17 @@ There are many hardcoded filenames inside the executable itself.
 Hardcoded files get loaded when needed.
 Some files have references to other files that are not hardcoded. In this case when the reference gets read the loader task gets this reference filename and searches for this filename in the TAD files. When the file has been found the TAC file gets opened, the file will be read into an buffer and the TAC file will be closed which frees the file handle.
 
+## .rmp files
+These files are for remapping disk filenames with new filenames i guess.
+
 ## Audio Filenames
 The audio filenames are hardcoded and will be extracted from the executable.
 
 ## Common Filenames
 This one is a bit more tricky because filenames get only searched when they are needed and there are only a limited amount of hardcoded filenames. The plan is to extract all the hardcoded filenames for the common file and open them up to see their references to other files.
+
+### assetremapping.json
+This file holds an hash collision table which could be used the find some missing filenames.
 
 ### .ui files
 These files hold all the textures for the UI.
