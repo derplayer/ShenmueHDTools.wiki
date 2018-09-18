@@ -24,5 +24,8 @@
 3. [Disc](https://pastebin.com/6aM7jpyr)
 4. [Disc](https://pastebin.com/Eu9UP5px)
 
+* Shenmue 2 - XBOX US
+1. [Disc](https://pastebin.com/FNyvWJyi)
+
 * What's Shemue
 1. [Disc](https://pastebin.com/e0jvJvYn)
