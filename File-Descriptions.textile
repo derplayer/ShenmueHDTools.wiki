@@ -1,6 +1,7 @@
 Shenmue 1 - Normal
 "Shenmue 1 Characters Names/IDs/Models":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_I/Characters_Names_IDs_Models.md
 "Shenmue 1 - Map Names/IDs":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_I/Map_Names_IDs.md
+"AFS Container list":https://github.com/derplayer/ShenmueHDTools/wiki/AFS-container-list
 
 Shenmue 2 
 "Shenmue 2 - Map Names/IDs":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_II/Map_Names_IDs.md
