@@ -141,3 +141,6 @@ REN_B-Ren
 SYE_B-Xiuying (Blue Dress)
 SYP_B-Xiuying (Brown Dress)
 YEA_L-Unused 
+
+Character missing from pastebin
+Wooden man MMJ_L
