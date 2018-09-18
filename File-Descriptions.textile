@@ -107,3 +107,37 @@ FATG - Fanta® Grapefruit
 CAFE - Coffee
 HIT - some unidentified smileys (don’t swap this)
 HMOT_CAN.BIN - drinking animation
+
+BREN-Unknown
+DTRY-Scout
+EDST-Unknown
+GJHF-Woman in What´s Shenmue
+HANA-seen in the end of Shenmue walking near you arcade
+JOHN-man with Chunyan (beta version)
+KBSO-Unknown
+KOKA-Unknown
+KWMT-seen in Shenmue II
+KYHN-Unknown
+KYKW-Unknown
+KZKI-Unknown
+MIRI-Unknown
+MKII-Unknown
+MSYU-Unknown
+MWAK-Unknown
+REKA-Unknown
+SBNK-seen in Shenmue II (Higt Tech appliances)
+SIIN-Unknown
+SONZ-seen in Shenmue II (Pigeon Food)
+SSYP-Xiuying (beta version)
+STP1-Izumi
+TKYM-seen in Shenmue II (in a Wise Men antique shop)
+X25L-Unknown
+X26L-Unknown
+YBBA-Unknown
+YNHS-Unknown
+
+These models are found in HUMANS.AFS I found too some models in MT5 format that are here:
+REN_B-Ren
+SYE_B-Xiuying (Blue Dress)
+SYP_B-Xiuying (Brown Dress)
+YEA_L-Unused 
