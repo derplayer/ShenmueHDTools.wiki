@@ -13,8 +13,10 @@ Disc 1 Scenes
 All Scene 01 and Entry 01
 
 JD00 - Sakuragaoka (In middle of sakuragaoka at 1/1)
+JD01 - Beta Sakuragaoka
 JD99 - Sakuragaoka Beta (0,1,2 hangs)
 JU00 - Yamanose (1/1 being coming from the Hazuki residence)
+JU01 - Beta Yamanose
 JU99 - Yamanose Beta (Enter 0,1,2 hangs)
 OP00 - Opening scene (Intro at 1/1)
 OP02 - Intro with shenhua (at 1/1)
@@ -91,3 +93,4 @@ PTLY - Ryo assaulting Gui Zhan (Cant remember ever having seen this)
 SNVE - Nozomi and boy assaulted scene
 HOKS - Crashing
 TER2 - crashing
+D001 - Wish Road
