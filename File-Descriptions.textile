@@ -142,5 +142,14 @@ SYE_B-Xiuying (Blue Dress)
 SYP_B-Xiuying (Brown Dress)
 YEA_L-Unused 
 
+FOLDER 80 (Heads speaking)
+FACE - Shenhua, complete prophecy (SAME AS SHENMUE II, DESPITE THE DIFFERENT ENGLISH TEXT)
+FACE2 - Ryo, training system
+FACE3 - Mark, work and money
+FACE4 - (¿Xiuying?) controls and item mannipulation
+FACE5 - Oishi-san, Magic Weather
+FACE6 - Chai, QTE
+FACE7 - Nozomi, Minigames
+
 Character missing from pastebin
 Wooden man MMJ_L
