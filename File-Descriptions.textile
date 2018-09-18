@@ -93,12 +93,12 @@ D001 - Wish Road
 Other
 
 Vending machine files
-VEND			Vending machine
-ATRK			Winning can (don’t swap this!)
-COKE			Coca Cola®
-SPRT			Sprite®
-FATO			Fanta® Orange
-FATG			Fanta® Grapefruit
-CAFE			Coffee
-HIT			some unidentified smileys (don’t swap this)
-HMOT_CAN.BIN	        drinking animation
+VEND - Vending machine
+ATRK - Winning can (don’t swap this!)
+COKE - Coca Cola®
+SPRT - Sprite®
+FATO - Fanta® Orange
+FATG - Fanta® Grapefruit
+CAFE - Coffee
+HIT - some unidentified smileys (don’t swap this)
+HMOT_CAN.BIN - drinking animation
