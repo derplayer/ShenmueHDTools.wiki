@@ -4,6 +4,7 @@ Shenmue 1 - Normal
 
 Shenmue 2 
 "Shenmue 2 - Map Names/IDs":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_II/Map_Names_IDs.md
+"Shenmue 2 - Character_Database_per_Filenames":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_II/Character_Database_per_Filenames.md
 
 Shenmue 1 - BETA 0.400 Descriptions
 Disc 1 Scenes
