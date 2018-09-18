@@ -1,15 +1,12 @@
-# WORK IN PROGRESS
-
 Shenmue 1 - Normal
-
 "Shenmue 1 Characters Names/IDs/Models":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_I/Characters_Names_IDs_Models.md
-
 "Shenmue 1 - Map Names/IDs":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_I/Map_Names_IDs.md
 
-BETA 0.400 Descriptions
+Shenmue 2 
+"Shenmue 2 - Map Names/IDs":https://github.com/Shenmue-Mods/Shenmue-Mods/blob/master/Shenmue_II/Map_Names_IDs.md
 
+Shenmue 1 - BETA 0.400 Descriptions
 Disc 1 Scenes
-
 All Scene 01 and Entry 01
 
 JD00 - Sakuragaoka (In middle of sakuragaoka at 1/1)
@@ -63,7 +60,6 @@ JHD0 - Hazuki Residence (outside)
 
 
 Disc 2
-
 All Scene 02
 
 ARAR - Asia Travel Company Cutscene
@@ -78,12 +74,10 @@ MS8S - Warehouse No 8
 YDB1 - Hazuki Residence Basement
 
 Disc 3
-
 All scene 03
 NBIK - Motorcycle (0 - Saved Nozo
 
 Passport
-
 All scene 99
 
 JBIK - Bike lending cutscene
