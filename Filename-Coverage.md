@@ -10,7 +10,7 @@
 | shaders_pc_5b7d8ad1 | 96 | 81 (84.38%) |
 | shaders_xb1_5b7d8ad1 | 220 | 0 (0.00%) |
 
-### Shenmue 2 (1.03)
+### Shenmue 2 (1.03) [WIP]
 | Archive | File count | Files covered | 
 | ------------- | ------------- | ------------- |
 | audio_eng_5b7bcbc7 | 894 | 152 (17.00%) |
