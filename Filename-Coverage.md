@@ -6,9 +6,9 @@
 | common_5b7d8ad1 | 1074 | 924 (86.03%) |
 | common_5b7f4e37 | 17 | 11 (64.71%) |
 | common_5b8888e7 | 174 | 166 (95.40%) |
-| disk | 5639 | 5633 (99.89%) |
-| shaders_pc | 96 | 81 (84.38%) |
-| shaders_xb1 | 220 | 0 (0.00%) |
+| disk_5b7d8ad1 | 5639 | 5633 (99.89%) |
+| shaders_pc_5b7d8ad1 | 96 | 81 (84.38%) |
+| shaders_xb1_5b7d8ad1 | 220 | 0 (0.00%) |
 
 ### Shenmue 2 (1.03)
 | Archive | File count | Files covered | 
