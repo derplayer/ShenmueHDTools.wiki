@@ -6,7 +6,12 @@ Welcome to the ShenmueHDTools wiki!
 * [Filename Coverage](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Coverage)
 ## Shenmue I & II
 * File Formats
+  * [AFS/IDX](https://github.com/derplayer/ShenmueHDTools/wiki/AFS-&-IDX-Files)
   * [DDS](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
+  * [PKF](https://github.com/derplayer/ShenmueHDTools/wiki/PKF-Files)
+  * [PKS](https://github.com/derplayer/ShenmueHDTools/wiki/PKS-Files)
+  * [PVR](https://github.com/derplayer/ShenmueHDTools/wiki/PVR-Files)
+  * [SPR](https://github.com/derplayer/ShenmueHDTools/wiki/SPR-Files)
   * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
 * Disk Stuff
   * [Filenames](https://github.com/derplayer/ShenmueHDTools/wiki/Shenmue---Dreamcast-FileIndex)
