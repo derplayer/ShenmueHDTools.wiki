@@ -1,3 +1,4 @@
+
 # Identifier
 | Identifier | Value | Value (Endianess Flip) | Description |
 | ------------- | ------------- | ------------- | ------------- |
@@ -39,6 +40,7 @@ This offset is used by the sub_004C84E0 routine and this routine jumps all over 
 #### Unknown entries
 Each entry is 16 byte long
 If entries are present than after the entries there is an 16 byte thingy.
+They look something like vertex indices to use same vertices/faces multiple times ([VBO Indexing](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-9-vbo-indexing/)) because some XB01's locations are missing.
 
 #### XB01 Location Dictionary
 After the unknown entries (if present, else they come right after the header) there is an dictionary with all the XB01 locations which hold the faces infos.
