@@ -7,3 +7,6 @@ The PKF file is an container for storing various files.
 | 0x04 | 0x04 | - | Content Size |
 | 0x08 | 0x04 | - | Unknown |
 | 0x0C | 0x04 | - | File Count |
+
+# File Entry
+The first entry is an DUMY entry which is not included in the file count.
