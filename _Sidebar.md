@@ -5,6 +5,7 @@
   * [Filename Coverage](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Coverage)
 * Shenmue I & II
   * File Formats
+    * [AFS/IDX](https://github.com/derplayer/ShenmueHDTools/wiki/AFS-&-IDX)
     * [DDS](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
     * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
   * Disk Stuff
