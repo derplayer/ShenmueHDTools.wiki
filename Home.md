@@ -1,8 +1,14 @@
 Welcome to the ShenmueHDTools wiki!
 
-Reverse Engineering Pages:
-* [DDS Files](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
-* [TAD Files](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files) - TAD file documentation
-* [DC FileIndex](https://github.com/derplayer/ShenmueHDTools/wiki/Shenmue---Dreamcast-FileIndex) - Dreamcast FileIndex documentation
-* [Filename Extraction](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Extraction) - Filename Extraction documentation
-* [Debug Mode](https://github.com/derplayer/ShenmueHDTools/wiki/Debug-Mode) - Debug Mode documentation
+## ShenmueHDTools
+* [Frequently Asked Questions](https://github.com/derplayer/ShenmueHDTools/wiki/FAQ)
+* [Filename Extraction](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Extraction)
+* [Filename Coverage](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Coverage)
+## Shenmue I & II
+* File Formats
+  * [DDS](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
+  * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
+* Disk Stuff
+  * [Filenames](https://github.com/derplayer/ShenmueHDTools/wiki/Shenmue---Dreamcast-FileIndex)
+  * [Descriptions](https://github.com/derplayer/ShenmueHDTools/wiki/File-Descriptions)
+* [Debug Mode](https://github.com/derplayer/ShenmueHDTools/wiki/Debug-Mode)
