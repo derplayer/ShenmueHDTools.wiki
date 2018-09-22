@@ -7,6 +7,7 @@
   * File Formats
     * [AFS/IDX](https://github.com/derplayer/ShenmueHDTools/wiki/AFS-&-IDX)
     * [DDS](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
+    * [PVR](https://github.com/derplayer/ShenmueHDTools/wiki/PVR)
     * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
   * Disk Stuff
     * [Filenames](https://github.com/derplayer/ShenmueHDTools/wiki/Shenmue---Dreamcast-FileIndex)
