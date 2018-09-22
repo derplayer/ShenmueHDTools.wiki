@@ -10,6 +10,7 @@
     * [PKF](https://github.com/derplayer/ShenmueHDTools/wiki/PKF)
     * [PKS](https://github.com/derplayer/ShenmueHDTools/wiki/PKS)
     * [PVR](https://github.com/derplayer/ShenmueHDTools/wiki/PVR)
+    * [SPR](https://github.com/derplayer/ShenmueHDTools/wiki/SPR)
     * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
   * Disk Stuff
     * [Filenames](https://github.com/derplayer/ShenmueHDTools/wiki/Shenmue---Dreamcast-FileIndex)
