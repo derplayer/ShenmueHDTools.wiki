@@ -7,6 +7,7 @@
   * File Formats
     * [AFS/IDX](https://github.com/derplayer/ShenmueHDTools/wiki/AFS-&-IDX-Files)
     * [DDS](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
+    * [MT7](https://github.com/derplayer/ShenmueHDTools/wiki/MT7-Files)
     * [PKF](https://github.com/derplayer/ShenmueHDTools/wiki/PKF-Files)
     * [PKS](https://github.com/derplayer/ShenmueHDTools/wiki/PKS-Files)
     * [PVR](https://github.com/derplayer/ShenmueHDTools/wiki/PVR-Files)
