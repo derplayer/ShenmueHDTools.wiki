@@ -1,3 +1,13 @@
-* File Formats
-  * [DDS](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
-  * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
+* [Home](https://github.com/derplayer/ShenmueHDTools/wiki)
+* ShenmueHDTools
+  * [Frequently Asked Questions](https://github.com/derplayer/ShenmueHDTools/wiki/FAQ)
+  * [Filename Extraction](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Extraction)
+  * [Filename Coverage](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Coverage)
+* Shenmue I & II
+  * File Formats
+    * [DDS](https://github.com/derplayer/ShenmueHDTools/wiki/DDS-Files)
+    * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
+  * Disk Stuff
+    * [Filenames](https://github.com/derplayer/ShenmueHDTools/wiki/Shenmue---Dreamcast-FileIndex)
+    * [Descriptions](https://github.com/derplayer/ShenmueHDTools/wiki/File-Descriptions)
+  * [Debug Mode](https://github.com/derplayer/ShenmueHDTools/wiki/Debug-Mode)
