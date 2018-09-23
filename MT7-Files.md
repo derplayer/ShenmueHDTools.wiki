@@ -1,3 +1,5 @@
+# Diagram [WIP]
+![](https://puu.sh/BzLeS/1e9d04c137.png)
 
 # Identifier
 | Identifier | Value | Value (Endianess Flip) | Description |
