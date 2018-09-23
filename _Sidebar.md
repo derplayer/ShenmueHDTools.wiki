@@ -22,3 +22,4 @@
 * Softimage|3D
   * File Formats
     * [HRC](https://github.com/derplayer/ShenmueHDTools/wiki/HRC-File)
+    * [SCN](https://github.com/derplayer/ShenmueHDTools/wiki/SCN-File-(SI3D))
