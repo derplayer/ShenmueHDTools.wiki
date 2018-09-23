@@ -14,14 +14,14 @@ The MT7 models are similar to the HRC Softimage|3D format with the 4 Byte identi
 | MDLX | 0x4D444C58 | 0x584C444D | Model Information |
 | MDOX | 0x4D444F58 | 0x584F444D | Model Information |
 | MDPX | 0x4D445058 | 0x5850444D | Model Information |
+| MDH7 | 0x4D444837 | 0x3748444D | Model Information |
+| MDHX | 0x4D444858 | 0x5848444D | Model Information |
 | TXT7 | 0x54585437 | 0x37545854 | Texture |
 | XB01 | 0x58423031 | 0x31304258 | Mesh Vertices |
 | WBTR | 0x57425452 | 0x52544257 | Skin Weight ? |
 | WVTX | 0x57565458 | 0x58545657 | Skin Weight Vertex |
 | WEVL | 0x5745564C | 0x4C564557 | Skin Weight ? |
 | WIDX | 0x57494458 | 0x58444957 | Skin Weight ? |
-| MDH7 | 0x4D444837 | 0x3748444D | - |
-| MDHX | 0x4D444858 | 0x5848444D | - |
 | FACE | 0x46414345 | 0x45434146 | - |
 | CLSG | 0x434C5347 | 0x47534C43 | - |
 | FACX | 0x46414358 | 0x58434146 | - |
