@@ -2,7 +2,8 @@
 # Identifier
 | Identifier | Value | Value (Endianess Flip) | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| MDCX | 0x4D444358 | 0x5843444D | Generic Information |
+| MDCX | 0x4D444358 | 0x5843444D | Generic Model Information |
+| MDPX | 0x4D445058 | 0x5850444D | Generic Model Information |
 | TXT7 | 0x54585437 | 0x37545854 | Texture |
 | MDC7 | 0x4D444337 | 0x3743444D | - |
 | MDL7 | 0x4D444C37 | 0x374C444D | - |
@@ -10,7 +11,6 @@
 | MDP7 | 0x4D445037 | 0x3750444D | - |
 | MDLX | 0x4D444C58 | 0x584C444D | - |
 | MDOX | 0x4D444F58 | 0x584F444D | - |
-| MDPX | 0x4D445058 | 0x5850444D | - |
 | MDH7 | 0x4D444837 | 0x3748444D | - |
 | MDHX | 0x4D444858 | 0x5848444D | - |
 | FACE | 0x46414345 | 0x45434146 | - |
