@@ -1,0 +1,1 @@
+Softimage scene file
