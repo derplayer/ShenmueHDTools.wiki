@@ -35,15 +35,22 @@
 | 0x0C | 0x04 | - | Count of entries |
 
 #### Offset to something (0x08)
-This offset is used by the sub_004C84E0 routine and this routine jumps all over the place, even over other MDCX identifier
+This offset is used by the sub_004C84E0 routine and this routine jumps all over the place, even over other MDCX identifier.
 
 #### Unknown entries
-Each entry is 16 byte long
+| Position | Length | Description |
+| ------------- | ------------- | ------------- |
+| 0x00 | 0x04 | Unknown |
+| 0x04 | 0x04 | Unknown |
+| 0x08 | 0x04 | Unknown |
+| 0x0C | 0x04 | Entry Index |
+
+Each entry is 16 byte long.
 If entries are present than after the entries there is an 8 byte thingy for each entry.
 They look something like vertex indices to use same vertices/faces multiple times ([VBO Indexing](http://www.opengl-tutorial.org/intermediate-tutorials/tutorial-9-vbo-indexing/)) because some XB01's locations are missing.
 
 #### XB01 Location Dictionary
-After the unknown entries (if present, else they come right after the header) there is an dictionary with all the XB01 locations which hold the faces infos.
+After the unknown entries (if present, else they come right after the header) there is an dictionary with all the XB01 locations which hold the faces infos. The sub_004CD570 routine modifies these location entries, which is called BEFORE the sub_004C84E0 routine.
 
 ## TXT7
 | Position | Length | Value | Description |
