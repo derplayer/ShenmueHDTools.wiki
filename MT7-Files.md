@@ -25,6 +25,8 @@
 | SHDS | 0x53484453 | 0x53444853 | - |
 | USE  | 0x55534520 | 0x20455355 | - |
 | fREe | 0x66524565 | 0x65455266 | - |
+| VMPL | 0x564D504C | 0x4C504D56 | - |
+| SHDM | 0x5348444D | 0x4D444853 | - |
 
 ## MDCX
 ### Header
@@ -32,7 +34,7 @@
 | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | 0x4D444358 (MDCX) | MDCX Identifier |
 | 0x04 | 0x04 | - | TEX7 Offset |
-| 0x08 | 0x04 | - | Offset to something |
+| 0x08 | 0x04 | - | Offset to something (sometimes XB01 locations) |
 | 0x0C | 0x04 | - | Count of entries |
 
 #### Offset to something (0x08)
@@ -57,3 +59,11 @@ After the unknown entries (if present, else they come right after the header) th
 | Position | Length | Value | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | 0x54585437 (TXT7) | TXT7 Identifier |
+
+## XB01
+| Position | Length | Value | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| 0x00 | 0x04 | 0x58423031 (XB01) | XB01 Identifier |
+| 0x18 | 0x04 | - | Count + 0x6 * 4? |
+| 0x1C | 0x04 | - | Unknown |
+| 0x28 | 0x04 | - | Unknown * 4 + 0x20 |
