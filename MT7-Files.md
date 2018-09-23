@@ -3,7 +3,7 @@ The MT7 models are similar to the HRC Softimage|3D format with the 4 Byte identi
 # Diagram [WIP]
 ![](https://puu.sh/BzLeS/1e9d04c137.png)
 
-# Identifier
+# Tokens
 | Identifier | Value | Value (Endianess Flip) | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | MDCX | 0x4D444358 | 0x5843444D | Model Information (+sub_004CD570) |
