@@ -11,6 +11,7 @@
     * [PKF](https://github.com/derplayer/ShenmueHDTools/wiki/PKF-Files)
     * [PKS](https://github.com/derplayer/ShenmueHDTools/wiki/PKS-Files)
     * [PVR](https://github.com/derplayer/ShenmueHDTools/wiki/PVR-Files)
+    * [SCN](https://github.com/derplayer/ShenmueHDTools/wiki/SCN-File)
     * [SPR](https://github.com/derplayer/ShenmueHDTools/wiki/SPR-Files)
     * [TAD](https://github.com/derplayer/ShenmueHDTools/wiki/TAD-Files)
   * Disk Stuff
