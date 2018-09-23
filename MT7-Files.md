@@ -34,8 +34,8 @@
 | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | 0x4D444358 (MDCX) | MDCX Identifier |
 | 0x04 | 0x04 | - | TEX7 Offset |
-| 0x08 | 0x04 | - | Offset to something (sometimes XB01 locations) |
-| 0x0C | 0x04 | - | Count of entries |
+| 0x08 | 0x04 | - | Offset to first MDCX Entry |
+| 0x0C | 0x04 | - | Count of TXT7 entries |
 
 #### Offset to something (0x08)
 This offset is used by the sub_004C84E0 routine and this routine jumps all over the place, even over other MDCX identifier.
@@ -59,6 +59,8 @@ After the unknown entries (if present, else they come right after the header) th
 | Position | Length | Value | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | 0x54585437 (TXT7) | TXT7 Identifier |
+| 0x04 | 0x04 | - | TXT7 Size |
+| 0x04 | 0x04 | - | TXT7 Entry Count |
 
 ## XB01
 | Position | Length | Value | Description |
