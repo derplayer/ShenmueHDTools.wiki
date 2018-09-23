@@ -1,0 +1,1 @@
+All Softimage-3D model geometry is stored on disk in a file format that uses the ".hrc" file extension. This same file can also store hierarchy information, materials and texture references; however, it cannot store cameras or lights.
