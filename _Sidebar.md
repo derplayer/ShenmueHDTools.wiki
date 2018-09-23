@@ -19,3 +19,6 @@
     * [Filenames](https://github.com/derplayer/ShenmueHDTools/wiki/Shenmue---Dreamcast-FileIndex)
     * [Descriptions](https://github.com/derplayer/ShenmueHDTools/wiki/File-Descriptions)
   * [Debug Mode](https://github.com/derplayer/ShenmueHDTools/wiki/Debug-Mode)
+* Softimage|3D
+  * File Formats
+    * [HRC](https://github.com/derplayer/ShenmueHDTools/wiki/HRC-File)
