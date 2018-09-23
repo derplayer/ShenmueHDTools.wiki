@@ -1,3 +1,5 @@
+The MT5 and MT7 models are similar to the HRC Softimage|3D format with the 4 Byte identifier thingy.
+
 # Diagram [WIP]
 ![](https://puu.sh/BzLeS/1e9d04c137.png)
 
