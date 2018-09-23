@@ -14,6 +14,10 @@
 | MDPX | 0x4D445058 | 0x5850444D | Model Information |
 | TXT7 | 0x54585437 | 0x37545854 | Texture |
 | XB01 | 0x58423031 | 0x31304258 | Mesh Vertices |
+| WBTR | 0x57425452 | 0x52544257 | Skin Weight ? |
+| WVTX | 0x57565458 | 0x58545657 | Skin Weight Vertex |
+| WEVL | 0x5745564C | 0x4C564557 | Skin Weight ? |
+| WIDX | 0x57494458 | 0x58444957 | Skin Weight ? |
 | MDH7 | 0x4D444837 | 0x3748444D | - |
 | MDHX | 0x4D444858 | 0x5848444D | - |
 | FACE | 0x46414345 | 0x45434146 | - |
@@ -22,7 +26,6 @@
 | CLSX | 0x434C5358 | 0x58534C43 | - |
 | LIGT | 0x4C494754 | 0x5447494C | - |
 | MAI  | 0x4D414920 | 0x2049414D | - |
-| WBTR | 0x57425452 | 0x52544257 | - |
 | SVMD | 0x53564D44 | 0x444D5653 | - |
 | SHDS | 0x53484453 | 0x53444853 | - |
 | USE  | 0x55534520 | 0x20455355 | - |
