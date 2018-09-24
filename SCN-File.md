@@ -1,1 +1,1 @@
-Softimage scene file
+Softimage scene similar file
