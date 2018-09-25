@@ -16,9 +16,9 @@ All the offsets of the IPAC format are relative to the IPAC Header, so for every
 | Position | Length | Value | Description |
 | ------------- | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | 0x50414B53 (IPAC) | IPAC Identifier |
-| 0x04 | 0x04 | - | Offset to Dictionary  |
+| 0x04 | 0x04 | - | Offset to dictionary / Size of content  |
 | 0x08 | 0x04 | - | File Count |
-| 0x0C | 0x04 | - | Offset to Dictionary |
+| 0x0C | 0x04 | - | Offset to dictionary / Size of content |
 
 The file entry dictionary of the IPAC file format is at the end of the file.
 
