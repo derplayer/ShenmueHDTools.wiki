@@ -39,3 +39,7 @@ The IDX file is an indices mapping file with filenames for the game.
 # IDX (SM2)
 
 TODO
+
+# IDX (HUMANS.IDX)
+
+TODO
