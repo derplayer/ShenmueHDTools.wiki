@@ -86,6 +86,9 @@ After the unknown entries (if present, else they come right after the header) th
 | 0x04 | 0x04 | - | TXT7 Size |
 | 0x04 | 0x04 | - | TXT7 Entry Count |
 
+### TXT7 Entry
+Each entry has 4 Bytes for the Offset and 8 Bytes for the texture name. Again the texture names come after the entries (offsets).
+
 ## XB01
 | Position | Length | Value | Description |
 | ------------- | ------------- | ------------- | ------------- |
