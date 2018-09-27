@@ -19,6 +19,14 @@
 | WEVL | 0x5745564C | 0x4C564557 | Skin Weight ? |
 | WIDX | 0x57494458 | 0x58444957 | Skin Weight ? |
 
+# MT5
+
+| Token | Value | Value (Endianess Flip) | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| HRCM | 0x4852434D | 0x4D435248 | Model Information |
+| PTRL | 0x5054524C | 0x4C525450 | - |
+| TEXL | 0x5445584C | 0x4C584554 | - |
+
 # Texture
 
 | Token | Value | Value (Endianess Flip) | Description |
