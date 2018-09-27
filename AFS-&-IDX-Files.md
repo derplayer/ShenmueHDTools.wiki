@@ -16,7 +16,7 @@ This format only has indices and the file offsets/sizes which need to be mapped 
 
 The files inside the AFS are arranged in an 2048 byte block size.
 
-# IDX
+# IDX (SM1)
 The IDX file is an indices mapping file with filenames for the game.
 
 ## Header (8 Bytes)
@@ -35,3 +35,7 @@ The IDX file is an indices mapping file with filenames for the game.
 | 0x0C | 0x02 | AFS Index |
 | 0x0E | 0x02 | AFS Last Index |
 | 0x10 | 0x04 | Unknown (Incrementing, some sort of offset) |
+
+# IDX (SM2)
+
+TODO
