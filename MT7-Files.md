@@ -59,6 +59,10 @@ This offset is used by the sub_004C84E0 routine and this routine jumps all over 
 | 0x34 | 0x04 | Previous Entry? |
 | 0x38 | 0x08 | Reserved |
 | 0x40 | 0x04 | MDCX Identifier |
+| 0x44 | 0x40 | 4x4 Matrix |
+| 0x84 | 0x04 | Count of some Entries |
+| 0x88 | 0x08 * Count | Entries |
+| 0x?? | 0x?? | Optional other tokens |
 
 #### TXT7 entries
 | Position | Length | Description |
