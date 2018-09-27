@@ -17,6 +17,13 @@ The GBIX (Global Index) is optional and not always present.
 
 ## GBIX (Global Index)
 Shenmue I & II don't seem to use this feature of the PVR files.
+* The Global Index is a unique number
+that is assigned to all textures.
+* Texture duplication is checked
+by comparing the Global Index
+numbers.
+* The Global Index is stored in a
+texture file.
 
 ## PVR Type
 This only shows some of the possible values, more are available but not needed. Only the first 2 bytes of the PVR Type are used.
