@@ -44,10 +44,23 @@ The MT7 models are similar to the HRC Softimage|3D format with the 4 Byte identi
 | 0x08 | 0x04 | - | Offset to first MDCX Entry |
 | 0x0C | 0x04 | - | Count of TXT7 entries |
 
-#### Offset to something (0x08)
+#### MDCX Entry (64 Bytes + MDCX Bytes)
 This offset is used by the sub_004C84E0 routine and this routine jumps all over the place, even over other MDCX identifier.
 
-#### Unknown entries
+| Position | Length | Description |
+| ------------- | ------------- | ------------- |
+| 0x00 | 0x04 | Some Flags? |
+| 0x04 | 0x0C | Translate (X,Y,Z) |
+| 0x10 | 0x0C | Rotation (X,Y,Z) |
+| 0x1C | 0x0C | Scale (X,Y,Z) |
+| 0x28 | 0x04 | XB01 Offset |
+| 0x2C | 0x04 | Child Entry? |
+| 0x30 | 0x04 | Sibling Entry? |
+| 0x34 | 0x04 | Previous Entry? |
+| 0x38 | 0x08 | Reserved |
+| 0x40 | 0x04 | MDCX Identifier |
+
+#### TXT7 entries
 | Position | Length | Description |
 | ------------- | ------------- | ------------- |
 | 0x00 | 0x04 | Unknown |
