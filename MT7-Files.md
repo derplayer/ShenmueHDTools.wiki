@@ -6,18 +6,18 @@ The MT7 models are similar to the HRC Softimage|3D format with the 4 Byte identi
 # Tokens
 | Identifier | Value | Value (Endianess Flip) | Description |
 | ------------- | ------------- | ------------- | ------------- |
-| MDCX | 0x4D444358 | 0x5843444D | Model Information (+sub_004CD570) |
-| MDC7 | 0x4D444337 | 0x3743444D | Model Information (+sub_004CD570)|
-| MDL7 | 0x4D444C37 | 0x374C444D | Model Information |
-| MDO7 | 0x4D444F37 | 0x374F444D | Model Information |
-| MDP7 | 0x4D445037 | 0x3750444D | Model Information |
-| MDLX | 0x4D444C58 | 0x584C444D | Model Information |
-| MDOX | 0x4D444F58 | 0x584F444D | Model Information |
-| MDPX | 0x4D445058 | 0x5850444D | Model Information |
-| MDH7 | 0x4D444837 | 0x3748444D | Model Information |
-| MDHX | 0x4D444858 | 0x5848444D | Model Information |
+| MDCX | 0x4D444358 | 0x5843444D | Character Model (+sub_004CD570) |
+| MDC7 | 0x4D444337 | 0x3743444D | Character Model (+sub_004CD570) |
+| MDLX | 0x4D444C58 | 0x584C444D | Map "Skybox" Geometry |
+| MDL7 | 0x4D444C37 | 0x374C444D | Map "Skybox" Geometry |
+| MDOX | 0x4D444F58 | 0x584F444D | Map Geometry |
+| MDO7 | 0x4D444F37 | 0x374F444D | Map Geometry |
+| MDPX | 0x4D445058 | 0x5850444D | Static Models (Props) |
+| MDP7 | 0x4D445037 | 0x3750444D | Static Models (Props) |
+| MDHX | 0x4D444858 | 0x5848444D | Model Information? |
+| MDH7 | 0x4D444837 | 0x3748444D | Model Information? |
 | TXT7 | 0x54585437 | 0x37545854 | Texture |
-| XB01 | 0x58423031 | 0x31304258 | Mesh Vertices |
+| XB01 | 0x58423031 | 0x31304258 | Mesh Data |
 | WBTR | 0x57425452 | 0x52544257 | Skin Weight ? |
 | WVTX | 0x57565458 | 0x58545657 | Skin Weight Vertex |
 | WEVL | 0x5745564C | 0x4C564557 | Skin Weight ? |
