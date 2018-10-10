@@ -37,6 +37,7 @@
 | PVRT | 0x50565254 | 0x54525650 | PowerVR Texture |
 
 # AFS
+
 | CHID | 0x43484944 | 0x44494843 | Character ID |
 | STDL | 0x5354444C | 0x4C445453 | Subtitle |
 | EXTD | 0x45585444 | 0x44545845 | Subtitle End |
