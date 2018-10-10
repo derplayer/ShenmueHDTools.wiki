@@ -14,8 +14,8 @@ The MT7 models are similar to the HRC Softimage|3D format with the 4 Byte identi
 | MDO7 | 0x4D444F37 | 0x374F444D | Map Geometry |
 | MDPX | 0x4D445058 | 0x5850444D | Static Models (Props) |
 | MDP7 | 0x4D445037 | 0x3750444D | Static Models (Props) |
-| MDHX | 0x4D444858 | 0x5848444D | Model Information? |
-| MDH7 | 0x4D444837 | 0x3748444D | Model Information? |
+| MDHX | 0x4D444858 | 0x5848444D | MDCX SubNode for Hands |
+| MDH7 | 0x4D444837 | 0x3748444D | MDCX SubNode for Hands |
 | TXT7 | 0x54585437 | 0x37545854 | Texture |
 | XB01 | 0x58423031 | 0x31304258 | Mesh Data |
 | WBTR | 0x57425452 | 0x52544257 | Skin Weight ? |
