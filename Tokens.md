@@ -38,6 +38,8 @@
 
 # AFS
 
+| Token | Value | Value (Endianess Flip) | Description |
+| ------------- | ------------- | ------------- | ------------- |
 | CHID | 0x43484944 | 0x44494843 | Character ID |
 | STDL | 0x5354444C | 0x4C445453 | Subtitle |
 | EXTD | 0x45585444 | 0x44545845 | Subtitle End |
