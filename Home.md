@@ -1,5 +1,7 @@
 Welcome to the ShenmueHDTools wiki!
 
+Note: Check out also https://wulinshu.com/wiki/index.php/Main_Page for more informations.
+
 ## ShenmueHDTools
 * [Frequently Asked Questions](https://github.com/derplayer/ShenmueHDTools/wiki/FAQ)
 * [Filename Extraction](https://github.com/derplayer/ShenmueHDTools/wiki/Filename-Extraction)
